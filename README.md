@@ -1,6 +1,6 @@
 # Q‑NLB‑UCB ‑‑ 30‑Dimensional Rastrigin Benchmark (Anonymous Release)
 
-This archive contains a reference implementation of **Q‑NLB‑UCB** together with the exact script (`synth_qnlbucb_30D_rastrigin.py`) used in the experiments reported in our AAAI 2026 submission.
+This archive contains a reference implementation of **Q‑NLB‑UCB** together with the exact script (`synth_qnlbucb_30D_rastrigin.py`) used in the experiments reported in our AAAI 2026 paper [arXiv:2503.03023 (https://arxiv.org/abs/2503.03023).
 
 ##  Quick start
 
